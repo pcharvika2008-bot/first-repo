@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roomies</title>
+    
+    <style>
+          .morphing-bg{
+                        width: 1000px;
+                        background:linear-gradient(45deg,#ee7752,#e73c7e,#23a6d5,#23d5ab);
+                        background-size: 400% 400%;
+                        animation: gradient 8s ease infinite, morph 5s ease infinite ;
+                        border-radius: 20px;
+                        transform-style: preserve-3d;
+                        box-shadow: 5px 15px 20px rgba(43, 144, 78, 0.4);
+                        border: 2.5px solid #eee;
+          }
+
+          /*keyframes for backgroung gradient animation */
+          @keyframes gradient {
+               0% { 
+                  background-position: 0% 50%;
+               }
+             50% {
+                background-position: 100% 50%;
+             }
+             100%{
+               background-position: 0% 50%;
+             }
+
+          }
+          /*keyframes for morphing shape */
+          @keyframes morph{
+                    0% {
+                         border-radius: 20px;
+                    }
+                    50%{
+                      border-radius: 50px;
+                    }
+                    100%{
+                      border-radius: 20px;
+                    }
+          }
+
+          .mainsection{
+                        display:flex;
+                        flex-flow: row;
+                        flex-direction: column-reverse;    
+                      }
+          .effect{
+                   text-align: center;
+                   font-family: Georgia, 'Times New Roman', Times, serif;
+                   
+                   color: whitesmoke;
+                   font-size: 10px;
+                   text-shadow:2px 2px 0px blueviolet,
+                               6px 2px 0px blueviolet, 8px 2px 0px blueviolet;
+          }
+          div:hover{
+                     background-color: aqua;
+          } 
+          a{
+            text-emphasis: none;
+          }
+          body{
+                background-image: url(hey.html.jpg);
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                background-size: cover;
+                background-color: rgb(0, 217, 255);
+          }
+           #para{ 
+                 
+                  background-image: url(hey.html.jpg);
+                  background:url(hey.html.jpg) no-repeat center center/cover;
+                  background-color: rgba(183, 30, 210, 0.76); 
+                  box-shadow:2px 2px 20px rgb(94, 23, 23) ,
+                            2px 2px 30px  rgb(153, 28, 28) ;
+                  padding: 5px;
+                  border-radius: 20px;
+                  text-align: center;
+                  text-shadow: 2px 2px 40px rgb(218, 230, 43);
+                  
+           }
+           
+           .container{
+                   background: linear-gradient(30deg,rgb(226, 43, 144),green,yellow,aqua,rgb(118, 21, 86));
+                   padding: 30px;
+                   text-align: center;
+                   font-size: large;
+                   animation: wavwmove 2s ease-out infinite,morph 2s ease-in infinite ;
+                   
+        }
+        @keyframes wavemove{
+                      0%{
+                         background-position: 0% 50%;
+                      }
+                     50%{
+                        background-position:100% 50% ;
+                     }
+                     100%{
+                        background-position: 0% 50%;
+                     }
+                    }
+        @keyframes morph {
+                  0%{
+                      border-radius: 0% 50%;
+                  }
+                  50%{
+                      border-radius: 100% 50%;
+                  }
+                  100%{
+                     border-radius: 0% 50%;
+                  }
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+        <p class="para">para</p>
+    </div>
+
+     <div class="morphing-bg">
+      <nav>
+
+        <i class="fa-brands fa-web-awesome"></i>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <i class="fa-brands fa-whatsapp"></i>
+        <a href="#harini">harini</a>
+        <a href="#lohitha">lohitha</a>
+        <a href="#sravya">sravya</a>
+      </nav>
+      <div class="effect">
+          <h1>hello guys</h1>
+      </div>
+     </div><br>
+      <div>
+         <select>
+             <option>harini</option>
+             <option>lohitha</option>
+             <option>sravya</option> 
+         </select>
+      </div><br>
+    
+    <fieldset>
+         <legend>Personal details</legend>
+         <form>
+           <label>Enter Name</label><br>
+           <input type="text" placeholder="fullname"value=charvika><br><br>
+           <label>Enter password</label><br>
+           <input type="password" placeholder="password"value=Ritu@123><br><br>
+         </form>
+         This is the main section
+         <section class="mainsection">
+         <fieldset style="border-style: 20px;">
+          
+          <div id="para">
+            <pr>this is the para</pr>
+          <i><h3>harini</h3></i> 
+         <i><pr>how was your day</pr></i>
+         </div>
+         </fieldset><br><br>
+         
+          <fieldset>
+            <div  id="para">
+           <i><h3>lohitha</h3></i>
+         <i><pr>how was your day</pr></i>
+          </div>
+         </fieldset><br><br>
+            
+         <fieldset>
+            <div id="para">
+            <i><h3>sravya</h3></i>
+            <i><pr>how was your day</pr></i>
+             </div>
+          </fieldset><br><br> 
+        </section>
+           
+        </fieldset>
+      </div>
+
+
+
+
+</body>
+</html>
